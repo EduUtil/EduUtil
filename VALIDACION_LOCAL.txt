@@ -1,6 +1,0 @@
-Correcciones XHTML 1.0 Strict aplicadas:
-- Enlace flotante de WhatsApp envuelto en un párrafo para respetar el modelo de contenido de body.
-- Controles del formulario agrupados en párrafos.
-- textarea incluye rows y cols obligatorios.
-
-La comprobación XML local no sustituye la validación oficial del W3C.
