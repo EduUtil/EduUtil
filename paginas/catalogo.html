@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
@@ -12,114 +12,212 @@
 
 <body>
 
-    <div class="encabezado">
-        <div class="logo">
-            <a href="../index.html">
-                <img src="../imagenes/logo.svg" alt="Logo de EduÚtil" />
-            </a>
-        </div>
+    <div id="encabezado">
 
-        <h1>EduÚtil</h1>
-        <p>Tu espacio de útiles escolares y educativos.</p>
+        <div class="contenedor">
+            <div class="cabecera-superior">
 
-        <div class="buscador">
-            <form action="catalogo.html" method="get">
-                <p>
-                    <input type="text" name="buscar" value="" />
-                    <input type="submit" value="Buscar" />
-                </p>
-            </form>
+                <div class="marca">
+                    <a href="../index.html">
+                        <img src="../imagenes/logo.svg" alt="EduÚtil" />
+                    </a>
+                </div>
+
+                <form class="buscador" action="catalogo.html" method="get">
+                    <p>
+                        <input type="text" name="buscar" value="" />
+                        <input type="submit" value="Buscar" />
+                    </p>
+                </form>
+
+                <div class="accesos">
+                    <a href="contacto.html">Atención al cliente</a>
+                </div>
+
+            </div>
         </div>
 
         <div class="menu">
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="catalogo.html">Catálogo</a></li>
-                <li><a href="pedidos.html">Pedidos</a></li>
-                <li><a href="nosotros.html">Nosotros</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
+            <div class="contenedor">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="pedidos.html">Pedidos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
         </div>
+
     </div>
 
-    <div class="contenido">
+    <div id="principal">
 
-        <h2>Nuestro catálogo</h2>
-        <p>Conoce algunos de los productos disponibles en EduÚtil.</p>
+        <div class="contenedor">
 
-        <div class="productos">
+            <div class="seccion">
 
-            <div class="tarjeta">
-                <img src="../imagenes/cuaderno.svg" alt="Cuaderno universitario" />
-                <h3>Cuaderno universitario</h3>
-                <p>Categoría: Papelería</p>
-                <p>100 hojas</p>
-                <p>Precio: $2.50</p>
-                <p><a class="boton" href="pedidos.html">Solicitar producto</a></p>
+                <h1>Nuestro catálogo</h1>
+                <p>Conoce algunos de los productos disponibles en EduÚtil.</p>
+
+                <div class="productos">
+
+                    <div class="tarjeta">
+                        <div class="foto">
+                            <img src="../imagenes/cuaderno.svg" alt="Cuaderno universitario" />
+                        </div>
+                        <div class="info">
+                            <h3>Cuaderno universitario</h3>
+                            <p>Categoría: Papelería</p>
+                            <p>100 hojas</p>
+                            <p class="precio">$2.50</p>
+                            <a class="boton" href="pedidos.html">Solicitar producto</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="foto">
+                            <img src="../imagenes/marcadores.svg" alt="Marcadores resaltadores" />
+                        </div>
+                        <div class="info">
+                            <h3>Marcadores resaltadores</h3>
+                            <p>Categoría: Escritura</p>
+                            <p>6 colores</p>
+                            <p class="precio">$3.50</p>
+                            <a class="boton" href="pedidos.html">Solicitar producto</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="foto">
+                            <img src="../imagenes/calculadora.svg" alt="Calculadora científica" />
+                        </div>
+                        <div class="info">
+                            <h3>Calculadora científica</h3>
+                            <p>Categoría: Matemáticas</p>
+                            <p>Funciones básicas</p>
+                            <p class="precio">$12.00</p>
+                            <a class="boton" href="pedidos.html">Solicitar producto</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="foto">
+                            <img src="../imagenes/mochila.svg" alt="Mochila escolar" />
+                        </div>
+                        <div class="info">
+                            <h3>Mochila escolar</h3>
+                            <p>Categoría: Organización</p>
+                            <p>Color azul</p>
+                            <p class="precio">$25.00</p>
+                            <a class="boton" href="pedidos.html">Solicitar producto</a>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <div class="foto">
+                            <img src="../imagenes/lapices.svg" alt="Lápices de colores" />
+                        </div>
+                        <div class="info">
+                            <h3>Lápices de colores</h3>
+                            <p>Categoría: Arte</p>
+                            <p>12 unidades</p>
+                            <p class="precio">$4.50</p>
+                            <a class="boton" href="pedidos.html">Solicitar producto</a>
+                        </div>
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="tarjeta">
-                <img src="../imagenes/marcadores.svg" alt="Marcadores resaltadores" />
-                <h3>Marcadores resaltadores</h3>
-                <p>Categoría: Escritura</p>
-                <p>6 colores</p>
-                <p>Precio: $3.50</p>
-                <p><a class="boton" href="pedidos.html">Solicitar producto</a></p>
+            <div class="panel">
+                <h2>¿Buscas otro artículo?</h2>
+                <p>Si no encuentras lo que necesitas, puedes comunicarte con nosotros.</p>
+                <p><a class="boton" href="contacto.html">Contáctanos</a></p>
             </div>
 
-            <div class="tarjeta">
-                <img src="../imagenes/calculadora.svg" alt="Calculadora científica" />
-                <h3>Calculadora científica</h3>
-                <p>Categoría: Matemáticas</p>
-                <p>Funciones básicas</p>
-                <p>Precio: $12.00</p>
-                <p><a class="boton" href="pedidos.html">Solicitar producto</a></p>
-            </div>
-
-            <div class="tarjeta">
-                <img src="../imagenes/mochila.svg" alt="Mochila escolar" />
-                <h3>Mochila escolar</h3>
-                <p>Categoría: Organización</p>
-                <p>Color azul</p>
-                <p>Precio: $25.00</p>
-                <p><a class="boton" href="pedidos.html">Solicitar producto</a></p>
-            </div>
-
-            <div class="tarjeta">
-                <img src="../imagenes/lapices.svg" alt="Lápices de colores" />
-                <h3>Lápices de colores</h3>
-                <p>Categoría: Arte</p>
-                <p>12 unidades</p>
-                <p>Precio: $4.50</p>
-                <p><a class="boton" href="pedidos.html">Solicitar producto</a></p>
-            </div>
-
-        </div>
-
-        <div class="panel">
-            <h2>¿Buscas otro artículo?</h2>
-            <p>Si no encuentras lo que necesitas, puedes comunicarte con nosotros.</p>
-            <p><a class="boton" href="contacto.html">Contáctanos</a></p>
         </div>
 
         <div class="beneficios">
-            <h2>¿Por qué elegir EduÚtil?</h2>
-            <ul>
-                <li>Productos útiles para estudiantes.</li>
-                <li>Atención y orientación al cliente.</li>
-                <li>Opciones para realizar pedidos.</li>
-            </ul>
+            <div class="contenedor">
+                <h2>¿Por qué elegir EduÚtil?</h2>
+
+                <div class="beneficios-grid">
+
+                    <div class="beneficio">
+                        <span>📚</span>
+                        <div>
+                            <strong>Productos educativos</strong>
+                            <p>Artículos para estudiantes.</p>
+                        </div>
+                    </div>
+
+                    <div class="beneficio">
+                        <span>✏️</span>
+                        <div>
+                            <strong>Variedad</strong>
+                            <p>Útiles para distintas actividades.</p>
+                        </div>
+                    </div>
+
+                    <div class="beneficio">
+                        <span>🤝</span>
+                        <div>
+                            <strong>Atención</strong>
+                            <p>Orientación para tus consultas.</p>
+                        </div>
+                    </div>
+
+                    <div class="beneficio">
+                        <span>🛍️</span>
+                        <div>
+                            <strong>Pedidos</strong>
+                            <p>Solicita los productos que necesitas.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
         </div>
 
     </div>
 
     <div class="pie">
-        <p>EduÚtil - Tu espacio de útiles escolares y educativos.</p>
-        <p>Para consultas, contáctanos por WhatsApp.</p>
-        <p>
-            <a href="https://wa.me/50767911074">Contactar por WhatsApp</a>
-        </p>
-        <p>Todos los derechos reservados.</p>
+        <div class="contenedor">
+
+            <div class="pie-grid">
+
+                <div>
+                    <h3>EduÚtil</h3>
+                    <p>Tu espacio de útiles escolares y educativos.</p>
+                </div>
+
+                <div>
+                    <h3>Enlaces</h3>
+                    <a href="../index.html">Inicio</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="pedidos.html">Pedidos</a>
+                </div>
+
+                <div>
+                    <h3>Información</h3>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div>
+                    <h3>Contáctanos</h3>
+                    <a href="https://wa.me/50767911074">WhatsApp</a>
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                <p>EduÚtil - Todos los derechos reservados.</p>
+            </div>
+
+        </div>
     </div>
 
     <p>
