@@ -1,0 +1,35 @@
+EDUÚTIL — PROYECTO INTEGRADOR XHTML + CSS
+
+Estructura:
+- index.html                         Inicio
+- css/estilos.css                    Hoja externa compartida y comentada
+- imagenes/                          Ilustraciones SVG locales
+- paginas/catalogo.html              Catálogo
+- paginas/contacto.html              Contacto y formulario
+- paginas/nosotros.html              Información del proyecto
+- paginas/pedidos.html               Solicitud de pedidos
+- documentos/lista-precios.html      Documento auxiliar de precios
+
+Las cinco páginas principales son index.html y las cuatro páginas dentro de paginas/.
+La lista de precios es un documento auxiliar, como pide la organización indicada.
+
+IMPORTANTE ANTES DE ENTREGAR:
+1. Busca en todos los archivos el texto 507XXXXXXXX y reemplázalo por el número de WhatsApp autorizado para el proyecto, en formato internacional y solo dígitos. No uses un número personal sin autorización.
+2. El formulario de contacto usa mailto:info@eduutil.com como demostración. Cambia el correo por uno autorizado o configura un servicio de formularios.
+3. El enlace de WhatsApp abre el chat del número configurado; para transferir automáticamente todos los campos del formulario se necesitaría JavaScript o un servicio externo. En este proyecto se mantiene el marcado y CSS como centro del trabajo.
+4. Abre index.html en el navegador. Comprueba todos los enlaces, imágenes y formularios.
+5. Valida cada una de las cinco páginas y el documento lista-precios.html en https://validator.w3.org/nu/ (para XHTML, selecciona comprobación por URL/archivo). Comprueba también estilos.css en https://jigsaw.w3.org/css-validator/.
+6. Toma capturas en escritorio y móvil. En el navegador puedes usar F12 y activar la vista adaptable.
+
+Características CSS:
+- Selectores de etiqueta, clase, identificador, descendientes, agrupados y pseudoclases.
+- Colores, tipografía, márgenes, relleno, bordes y sombras (modelo de cajas).
+- Grid y Flexbox para distribución.
+- @media para adaptación responsive.
+- :hover, :focus, transition y transform para interacción y zoom.
+- @keyframes para animación de título.
+- Galería horizontal con desplazamiento CSS.
+- prefers-reduced-motion para respetar preferencias de movimiento.
+
+Nota XHTML:
+Los documentos usan XHTML 1.0 Strict con etiquetas en minúsculas, atributos entre comillas, elementos vacíos autocerrados y anidamiento correcto. La etiqueta viewport es una práctica moderna de adaptación; si el validador XHTML 1.0 Strict la marca como no permitida, retírala o usa el perfil de validación solicitado por el docente. El CSS mantiene el diseño responsive.
