@@ -1,3 +1,4 @@
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
 <head>
@@ -6,36 +7,171 @@
  <link rel="stylesheet" type="text/css" href="../css/estilos.css" />
 </head>
 <body>
+
 <div id="encabezado">
  <div class="contenedor cabecera-superior">
-  <div class="marca"><a href="../index.html"><img src="../imagenes/logo.svg" alt="EduÚtil, artículos para estudiar" /></a></div>
-  <form class="buscador" action="paginas/catalogo.html" method="get"><input type="text" name="buscar" value="" /><button type="submit">Buscar</button></form>
-  <div class="accesos"><a href="../paginas/contacto.html">Contacto</a>　|　<a href="../paginas/pedidos.html">🛒 Pedidos</a></div>
+  <div class="marca">
+   <a href="../index.html">
+    <img src="../imagenes/logo.svg" alt="EduÚtil, artículos para estudiar" />
+   </a>
+  </div>
+
+  <form class="buscador" action="catalogo.html" method="get">
+   <p>
+    <input type="text" name="buscar" value="" />
+    <input type="submit" value="Buscar" />
+   </p>
+  </form>
+
+  <div class="accesos">
+   <a href="../paginas/contacto.html">Contacto</a>　|　
+   <a href="../paginas/pedidos.html">🛒 Pedidos</a>
+  </div>
  </div>
- <div class="menu"><div class="contenedor"><ul>
-  <li><a href="../index.html">Inicio</a></li><li><a href="../paginas/catalogo.html">Productos</a></li><li><a href="../documentos/lista-precios.html">Lista de precios</a></li><li><a href="../paginas/nosotros.html">Sobre nosotros</a></li><li><a href="../paginas/contacto.html">Contacto</a></li>
- </ul></div></div>
+
+ <div class="menu">
+  <div class="contenedor">
+   <ul>
+    <li><a href="../index.html">Inicio</a></li>
+    <li><a href="../paginas/catalogo.html">Productos</a></li>
+    <li><a href="../documentos/lista-precios.html">Lista de precios</a></li>
+    <li><a href="../paginas/nosotros.html">Sobre nosotros</a></li>
+    <li><a href="../paginas/contacto.html">Contacto</a></li>
+   </ul>
+  </div>
+ </div>
 </div>
-<div class="contenedor"><div class="seccion"><span class="etiqueta">Estamos para ayudarte</span><h1>Contacto</h1><p>Envíanos tus dudas sobre productos, precios o disponibilidad.</p>
- <div class="panel-grid"><div class="panel"><h2>Información</h2><p><strong>Ubicación:</strong> Penonomé, Panamá</p><p><strong>Correo:</strong> info@eduutil.com (demostrativo)</p><p><strong>Atención:</strong> consultas mediante el formulario o WhatsApp.</p><a class="boton" href="https://wa.me/507XXXXXXXX">Abrir WhatsApp</a><p class="nota"></p></div>
- <div class="panel"><h2>¿Cómo podemos ayudarte?</h2><p>Completa el formulario con tu nombre, correo y consulta. El formulario es demostrativo y requiere configurar un servicio de recepción para enviar mensajes.</p></div></div>
- <form class="formulario" action="mailto:info@eduutil.com" method="post" enctype="text/plain">
- <h2>Formulario de contacto</h2><div class="campo"><label for="nombre">Nombre:</label><input type="text" id="nombre" name="nombre" /></div>
- <div class="campo"><label for="correo">Correo electrónico:</label><input type="text" id="correo" name="correo" /></div>
- <div class="campo"><label for="asunto">Asunto:</label><select id="asunto" name="asunto"><option value="consulta">Consulta de productos</option><option value="precios">Lista de precios</option><option value="pedido">Estado de pedido</option></select></div>
- <div class="campo"><label for="mensaje">Mensaje:</label><textarea id="mensaje" name="mensaje"></textarea></div><p><input class="boton" type="submit" value="Preparar mensaje" /></p><p class="nota">La opción mailto abre el programa de correo configurado en el dispositivo.</p>
- </form></div></div>
-<div class="beneficios"><div class="contenedor beneficios-grid">
- <div class="beneficio"><span>🚚</span><div><strong>Entregas coordinadas</strong><small>Consulta disponibilidad.</small></div></div>
- <div class="beneficio"><span>🛡️</span><div><strong>Compra confiable</strong><small>Atención clara y directa.</small></div></div>
- <div class="beneficio"><span>💳</span><div><strong>Pagos flexibles</strong><small>Consulta los métodos.</small></div></div>
- <div class="beneficio"><span>🎧</span><div><strong>Atención personalizada</strong><small>Estamos para ayudarte.</small></div></div>
- </div></div>
- <div class="pie"><div class="contenedor"><div class="pie-grid">
- <div><h3>📘 EduÚtil</h3><p>Todo lo que necesitas para estudiar.</p></div>
- <div><h3>Enlaces</h3><a href="../index.html">Inicio</a><a href="../paginas/catalogo.html">Productos</a><a href="../paginas/pedidos.html">Pedidos</a></div>
- <div><h3>Información</h3><a href="../paginas/nosotros.html">Sobre nosotros</a><a href="../documentos/lista-precios.html">Lista de precios</a></div>
- <div><h3>Contacto</h3><a href="../paginas/contacto.html">Formulario de contacto</a><a href="https://wa.me/50767911074">WhatsApp: configurar número</a><p>Penonomé, Panamá</p></div>
- </div><div class="copyright">© 2026 EduÚtil.</div></div></div>
+
+<div class="contenedor">
+ <div class="seccion">
+  <span class="etiqueta">Estamos para ayudarte</span>
+  <h1>Contacto</h1>
+  <p>Envíanos tus dudas sobre productos, precios o disponibilidad.</p>
+
+  <div class="panel-grid">
+   <div class="panel">
+    <h2>Información</h2>
+    <p><strong>Ubicación:</strong> Penonomé, Panamá</p>
+    <p><strong>Correo:</strong> info@eduutil.com (demostrativo)</p>
+    <p><strong>Atención:</strong> consultas mediante el formulario o WhatsApp.</p>
+    <a class="boton" href="https://wa.me/50767911074">Abrir WhatsApp</a>
+   </div>
+
+   <div class="panel">
+    <h2>¿Cómo podemos ayudarte?</h2>
+    <p>Completa el formulario con tu nombre, correo y consulta. El formulario es demostrativo y requiere un programa de correo configurado para enviar mensajes.</p>
+   </div>
+  </div>
+
+  <form class="formulario" action="mailto:info@eduutil.com" method="post" enctype="text/plain">
+   <h2>Formulario de contacto</h2>
+
+   <div class="campo">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" />
+   </div>
+
+   <div class="campo">
+    <label for="correo">Correo electrónico:</label>
+    <input type="text" id="correo" name="correo" />
+   </div>
+
+   <div class="campo">
+    <label for="asunto">Asunto:</label>
+    <select id="asunto" name="asunto">
+     <option value="consulta">Consulta de productos</option>
+     <option value="precios">Lista de precios</option>
+     <option value="pedido">Estado de pedido</option>
+    </select>
+   </div>
+
+   <div class="campo">
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" rows="6" cols="40"></textarea>
+   </div>
+
+   <p>
+    <input class="boton" type="submit" value="Preparar mensaje" />
+   </p>
+
+   <p class="nota">La opción mailto abre el programa de correo configurado en el dispositivo.</p>
+  </form>
+
+ </div>
+</div>
+
+<div class="beneficios">
+ <div class="contenedor beneficios-grid">
+  <div class="beneficio">
+   <span>🚚</span>
+   <div>
+    <strong>Entregas coordinadas</strong>
+    <small>Consulta disponibilidad.</small>
+   </div>
+  </div>
+
+  <div class="beneficio">
+   <span>🛡️</span>
+   <div>
+    <strong>Compra confiable</strong>
+    <small>Atención clara y directa.</small>
+   </div>
+  </div>
+
+  <div class="beneficio">
+   <span>💳</span>
+   <div>
+    <strong>Pagos flexibles</strong>
+    <small>Consulta los métodos.</small>
+   </div>
+  </div>
+
+  <div class="beneficio">
+   <span>🎧</span>
+   <div>
+    <strong>Atención personalizada</strong>
+    <small>Estamos para ayudarte.</small>
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="pie">
+ <div class="contenedor">
+  <div class="pie-grid">
+   <div>
+    <h3>📘 EduÚtil</h3>
+    <p>Todo lo que necesitas para estudiar.</p>
+   </div>
+
+   <div>
+    <h3>Enlaces</h3>
+    <a href="../index.html">Inicio</a>
+    <a href="../paginas/catalogo.html">Productos</a>
+    <a href="../paginas/pedidos.html">Pedidos</a>
+   </div>
+
+   <div>
+    <h3>Información</h3>
+    <a href="../paginas/nosotros.html">Sobre nosotros</a>
+    <a href="../documentos/lista-precios.html">Lista de precios</a>
+   </div>
+
+   <div>
+    <h3>Contacto</h3>
+    <a href="../paginas/contacto.html">Formulario de contacto</a>
+    <a href="https://wa.me/50767911074">WhatsApp</a>
+    <p>Penonomé, Panamá</p>
+   </div>
+  </div>
+
+  <div class="copyright">© 2026 EduÚtil.</div>
+ </div>
+</div>
+
+<p>
  <a class="whatsapp" href="https://wa.me/50767911074" title="Contactar por WhatsApp">WhatsApp</a>
-</body></html>
+</p>
+
+</body>
+</html>
